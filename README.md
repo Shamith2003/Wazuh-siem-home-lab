@@ -45,6 +45,11 @@ A hands-on security monitoring lab demonstrating the deployment of a *Wazuh SIEM
 - Verified that the Windows agent appeared as *Active* in the Wazuh Dashboard.
 - Created, modified, and deleted test files inside the monitored directory and confirmed real-time FIM alerts triggered on the dashboard.
 
+### 5. Dashboard & FIM Verification
+  ![Wazuh FIM Alert](screenshots/Screenshot 2026-12-08 094126.png)
+  ![Active Windows Agent](screenshots/Screenshot 2026-12-08 094311.png)
+  ![Security Alerts Overview](screenshots/Screenshot 2026-12-08 094612.png)
+
 ---
 
 ## 🛠️ Technologies & Skills Demonstrated
