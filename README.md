@@ -46,9 +46,14 @@ A hands-on security monitoring lab demonstrating the deployment of a *Wazuh SIEM
 - Created, modified, and deleted test files inside the monitored directory and confirmed real-time FIM alerts triggered on the dashboard.
 
 ### 5. Dashboard & FIM Verification
-  ![Wazuh FIM Alert](screenshots/Screenshot 2026-12-08 094126.png)
-  ![Active Windows Agent](screenshots/Screenshot 2026-12-08 094311.png)
-  ![Security Alerts Overview](screenshots/Screenshot 2026-12-08 094612.png)
+*Wazuh FIM Alert*
+![Wazuh FIM Alert](screenshots/Screenshot%202026-12-08%20094126.png)
+
+*Active Windows Agent*
+![Active Windows Agent](screenshots/Screenshot%202026-12-08%20094311.png)
+
+*Security Alerts Overview*
+![Security Alerts Overview](screenshots/Screenshot%202026-12-08%20094612.png)
 
 ---
 
